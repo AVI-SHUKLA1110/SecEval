@@ -15,8 +15,6 @@ Both tasks also report `valid_json` (did the model follow the output format).
 
 ## Architecture
 
-!Screenshot 2026-12-02 at 10.02.29 PM.png
-
 Components:
 
 - **Dataset** (`data/`): JSONL, one case per line: `id`, `task`, `input`, `label`.
@@ -56,18 +54,7 @@ json
 {"id": "t3", "task": "triage", "input": "<alert text>", "label": {"verdict": "true_positive", "severity": "critical"}}{"id": "v1", "task": "vuln",   "input": "<code snippet>", "label": {"cwe": "CWE-89"}}
 ```
 
-## Roadmap
-
-- [ ]  Grow dataset to 50–100 reviewed cases per task, including hard negatives (benign-but-scary alerts, safe code that looks risky)
-- [ ]  Run and compare 3+ models; publish results table
-- [ ]  Replace home-made tracing with Langfuse (or move evals onto Inspect AI)
-- [ ]  Failure-mode analysis (which cases each model gets wrong, and why)
-- [ ]  Add a CI run and a results page
-
 ## Results
 
 *Not yet run on real models.*
 
-## Limitations
-
-Small hand-built dataset; exact-match scoring; single-turn prompts only. Results at this stage are indicative, not conclusive.
